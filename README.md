@@ -6,13 +6,17 @@ O tema escolhido para o desenvolvimento deste caderno temático foi Leonardo da 
 LINKS YOUTUBE:
 
 https://www.youtube.com/watch?v=R90M457ibPA
+
 https://www.youtube.com/watch?v=E4lFPIqsw_U
+
 https://www.youtube.com/watch?v=LiNpV-T0C_w
 
 LINKS WEB:
 
 https://www.wikiart.org/pt/leonardo-da-vinci
+
 https://artsandculture.google.com/story/7-fatos-sobre-leonardo-da-vinci/ygUhkgPY-gIiew?hl=pt-BR
+
 https://www.leonardodavinci.net/#google_vignette
 
 🧠 PERGUNTA 1
